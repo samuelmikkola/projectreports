@@ -1,12 +1,12 @@
-# 📁 University Project Reports
+#  University Project Reports
 
 A collection of academic project reports completed during my studies at Aalto University, covering machine learning, Bayesian statistics, and deep learning for signal processing.
 
 ---
 
-## 📄 Projects
+##  Projects
 
-### 🔊 Audio Watermarking Using Deep Learning
+###  Audio Watermarking Using Deep Learning
 **Course:** Bachelor's Thesis — Electronics and Electrical Engineering (Information Technology)
 
 A literature study comparing five state-of-the-art deep learning-based audio watermarking systems: **RobustDNN**, **WavMark**, **MaskMark**, **AudioSeal**, and **SilentCipher**. The study evaluates each method across imperceptibility, robustness, capacity, and real-time feasibility.
@@ -21,7 +21,7 @@ A literature study comparing five state-of-the-art deep learning-based audio wat
 
 ---
 
-### 🦠 Bayesian Analysis of SARS-CoV-2 PCR Test Outcomes Across Clinics
+###  Bayesian Analysis of SARS-CoV-2 PCR Test Outcomes Across Clinics
 **Course:** Bayesian Data Analysis
 
 A Bayesian modeling project analyzing 15,223 SARS-CoV-2 PCR test records from the Children's Hospital of Philadelphia (CHOP), collected during the first 100 days of the pandemic. Two Bayesian logistic regression models were compared: a non-hierarchical baseline and a hierarchical model with clinic-level random intercepts across 88 clinics.
@@ -38,7 +38,7 @@ A Bayesian modeling project analyzing 15,223 SARS-CoV-2 PCR test records from th
 
 ---
 
-### 🔤 Classification of Handwritten Greek Letters
+###  Classification of Handwritten Greek Letters
 **Course:** Machine Learning
 
 A machine learning classification project on the GCDB (Greek Character Database) dataset of 240 handwritten Greek letter images (24 classes, 10 images/class). Logistic Regression was applied both on the raw pixel data and on PCA-reduced features.
@@ -54,7 +54,7 @@ A machine learning classification project on the GCDB (Greek Character Database)
 
 ---
 
-## 🛠️ Skills Demonstrated
+##  Skills Demonstrated
 
 | Area | Technologies |
 |---|---|
@@ -65,6 +65,6 @@ A machine learning classification project on the GCDB (Greek Character Database)
 
 ---
 
-## 👤 Author
+##  Author
 
 **Matti Samuel Mikkola**  
